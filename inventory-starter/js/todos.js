@@ -23,13 +23,9 @@ $('stock-form').addEventListener('submit',event=>{
   // TODO: for stock out, reject quantity > available stock.
   // TODO: update product.quantity.
   // TODO: append transaction {id,date,productId,productName,type,quantity,remaining,note}.
-  // TODO: saveData(), renderAll(), renderHistory(), reset form, notify user.
+  // TODO: saveData(), renderAll(), reset form, notify user.
   notify('TODO: implement stock updates');
 });
-function renderHistory(){
-  // TODO: render store.transactions in #history-rows, newest first.
-  // Hint: use safe() for text supplied by users.
-}
 
 // STUDENT 4: Reports
 function renderReports(){
